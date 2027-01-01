@@ -1,0 +1,10 @@
+google-genai>=3.12.0
+python-dotenv
+pandas
+numpy
+yfinance
+ta
+scikit-learn
+joblib
+streamlit
+plotly
